@@ -181,7 +181,7 @@ Observations:
 - Certain months (like November and December) show higher revenue.
 - Sales growth is influenced by bulk purchases and high-priced items.
 
-8. **Find the top 5 customers based on the highest total sales **:
+8. **Find the top 5 customers based on the highest total sales**:
 ```sql
 SELECT customer_id, SUM(total_sale) AS total_sale FROM sales
 GROUP BY customer_id
@@ -233,5 +233,5 @@ Observations:
 
 The retail business demonstrates balanced category performance with Electronics leading in revenue and Clothing leading in order volume. High-value transactions are driven by bulk purchases and premium pricing. Middle-aged customers form a strong segment for Beauty products. Strategic focus on bulk sales and high-demand months like November can further improve profitability.
 
-- [Dataset link](https://github.com/aayushmanmukherjee/Retail_Sales_SQL/blob/main/SQL%20%20Retail%20Sales%20Analysis_utf%20.csv)
+- [Dataset link](https://github.com/aayushmanmukherjee/Retail_Sales_SQL/blob/main/SQL%20-%20Retail%20Sales%20Analysis_utf%20.csv)
 - [SQL queries file link](https://github.com/aayushmanmukherjee/Retail_Sales_SQL/blob/main/retail_sales_queries.sql)
